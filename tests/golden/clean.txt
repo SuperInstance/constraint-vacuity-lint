@@ -1,0 +1,4 @@
+constraint-vacuity-lint 0.1.0 — CVL1
+set: 2 rights, 5 constraints, 3 fields
+note C-NO-FLOAT-DECLARED: declared unreachable and not flagged: defence in depth: the float variant is kept for the API that will admit fractional spends
+verdict: ACCEPT (0 finding(s), 1 note(s))

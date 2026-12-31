@@ -1,0 +1,20 @@
+{
+  "version": "CVL1",
+  "fields": [{"name": "record_id", "kinds": ["int"]}],
+  "predicates": [
+    {"name": "record", "defined": true, "primitive": false,
+     "facts": [{"predicate": "record", "about": "record", "conditions": [{"declared": "record_id"}]}]}
+  ],
+  "rights": [],
+  "constraints": [
+    {"id": "C-REVOKED", "kind": "prohibition",
+     "guards": [{"declared": "record_id"}],
+     "forbids": [],
+     "requirements": [],
+     "predicate_forbids": [{"predicate": "revoked", "role": "forbidden", "negated": true}],
+     "group": null,
+     "failure_mode": "a record whose right to contest has been revoked",
+     "witness": {"fields": [{"field": "record_id", "kind": "int", "value": 3}], "predicates": [], "rights": []},
+     "declared_unreachable": null}
+  ]
+}

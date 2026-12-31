@@ -1,0 +1,17 @@
+{
+  "version": "CVL1",
+  "fields": [{"name": "spend", "kinds": ["int"]}],
+  "predicates": [],
+  "rights": [],
+  "constraints": [
+    {"id": "C-NO-FLOAT-DECLARED", "kind": "prohibition",
+     "guards": [],
+     "forbids": [{"kind": {"field": "spend", "kind": "float"}}],
+     "requirements": [],
+     "predicate_forbids": [],
+     "group": null,
+     "failure_mode": "a proposal that declares a fractional spend",
+     "witness": {"fields": [{"field": "spend", "kind": "int", "value": 150}], "predicates": [], "rights": []},
+     "declared_unreachable": "defence in depth: the float variant is kept for the API that will admit fractional spends"}
+  ]
+}

@@ -1,0 +1,4 @@
+constraint-vacuity-lint 0.1.0 — CVL1
+set: 0 rights, 1 constraints, 1 fields
+D1 C-NO-FAILURE-MODE: no constructible failure mode — the constraint names no failure mode; without one there is nothing for it to forbid, and no witness exists that could construct the failure it does not name
+verdict: REFUSE-INFEASIBLE (1 finding(s), 0 note(s))

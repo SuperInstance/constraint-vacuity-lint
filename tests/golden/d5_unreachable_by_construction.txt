@@ -1,0 +1,4 @@
+constraint-vacuity-lint 0.1.0 — CVL1
+set: 0 rights, 1 constraints, 1 fields
+D5 C-NO-FLOAT: unreachable by construction — the constraint names the kind 'float' on the field 'spend', whose declared domain carries only int; the type system already forbids it, so this check is a no-op
+verdict: REFUSE-INFEASIBLE (1 finding(s), 0 note(s))

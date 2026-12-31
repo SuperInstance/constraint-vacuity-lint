@@ -1,0 +1,5 @@
+constraint-vacuity-lint 0.1.0 — CVL1
+set: 0 rights, 1 constraints, 1 fields
+D1 C-WITNESS-DOES-NOT-FIRE: no constructible failure mode — the constraint names a failure mode but its own witness does not violate it; the failure mode it names is not the one the constraint forbids
+  witness: spend=50:int
+verdict: REFUSE-INFEASIBLE (1 finding(s), 0 note(s))

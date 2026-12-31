@@ -1,0 +1,4 @@
+constraint-vacuity-lint 0.1.0 — CVL1
+set: 0 rights, 1 constraints, 1 fields
+D3 C-REVOKED: undefined predicate under negation-as-failure — the predicate 'revoked' is used under a negation but is defined nowhere; under negation-as-failure the negation always succeeds, so the constraint fires on everything its guards allow and forbids nothing specific
+verdict: REFUSE-INFEASIBLE (1 finding(s), 0 note(s))

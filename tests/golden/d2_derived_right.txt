@@ -1,0 +1,5 @@
+constraint-vacuity-lint 0.1.0 — CVL1
+set: 1 rights, 1 constraints, 1 fields
+D2 R-MAY-CONTEST-DERIVED: right derived from its own subject matter — the right 'R-MAY-CONTEST-DERIVED' is derived from 'record', which is about 'record' — the right's own subject kind; the right therefore holds for every subject of that kind, so a prohibition that forbids its absence can never fire
+  also involves: C-CONTEST-RIGHT-HELD
+verdict: REFUSE-INFEASIBLE (1 finding(s), 0 note(s))

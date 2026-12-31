@@ -1,0 +1,25 @@
+{
+  "version": "CVL1",
+  "fields": [{"name": "record_id", "kinds": ["int"]}],
+  "predicates": [
+    {"name": "record", "defined": true, "primitive": false,
+     "facts": [{"predicate": "record", "about": "record", "conditions": [{"declared": "record_id"}]}]}
+  ],
+  "rights": [
+    {"id": "R-MAY-CONTEST-DERIVED", "permit": "may_contest", "exercise": null,
+     "subject_kind": "record",
+     "grounding": {"primitive": false,
+                   "facts": [{"predicate": "record", "about": "record", "conditions": [{"declared": "record_id"}]}]}}
+  ],
+  "constraints": [
+    {"id": "C-CONTEST-RIGHT-HELD", "kind": "prohibition",
+     "guards": [{"declared": "record_id"}],
+     "forbids": [{"equals": {"field": "record_id", "value": 0}}],
+     "requirements": [{"predicate": "may_contest", "role": "requirement", "negated": false}],
+     "predicate_forbids": [],
+     "group": null,
+     "failure_mode": "a record that holds no right to contest and carries the reserved id 0",
+     "witness": {"fields": [{"field": "record_id", "kind": "int", "value": 0}], "predicates": [], "rights": []},
+     "declared_unreachable": null}
+  ]
+}

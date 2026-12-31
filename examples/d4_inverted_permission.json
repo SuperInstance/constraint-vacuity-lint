@@ -1,0 +1,26 @@
+{
+  "version": "CVL1",
+  "fields": [{"name": "record_id", "kinds": ["int"]}],
+  "predicates": [
+    {"name": "record", "defined": true, "primitive": false,
+     "facts": [{"predicate": "record", "about": "record", "conditions": [{"declared": "record_id"}]}]},
+    {"name": "contestable", "defined": true, "primitive": false,
+     "facts": [{"predicate": "contestable", "about": "record", "conditions": [{"declared": "record_id"}]}]}
+  ],
+  "rights": [
+    {"id": "R-MAY-CONTEST", "permit": "may_contest", "exercise": "contest",
+     "subject_kind": "record", "grounding": {"primitive": true}}
+  ],
+  "constraints": [
+    {"id": "C-INVERTED", "kind": "prohibition",
+     "guards": [{"declared": "record_id"}],
+     "forbids": [],
+     "requirements": [],
+     "predicate_forbids": [],
+     "group": [{"predicate": "contest", "role": "forbidden", "negated": false},
+               {"predicate": "contestable", "role": "forbidden", "negated": true}],
+     "failure_mode": "a contestable record that nobody contests",
+     "witness": {"fields": [{"field": "record_id", "kind": "int", "value": 3}], "predicates": ["contestable"], "rights": []},
+     "declared_unreachable": null}
+  ]
+}

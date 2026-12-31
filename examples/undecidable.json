@@ -1,0 +1,17 @@
+{
+  "version": "CVL1",
+  "fields": [],
+  "predicates": [],
+  "rights": [],
+  "constraints": [
+    {"id": "C-READS-UNDECLARED", "kind": "prohibition",
+     "guards": [{"declared": "spend"}],
+     "forbids": [],
+     "requirements": [],
+     "predicate_forbids": [],
+     "group": null,
+     "failure_mode": "a proposal that declares a spend",
+     "witness": null,
+     "declared_unreachable": null}
+  ]
+}

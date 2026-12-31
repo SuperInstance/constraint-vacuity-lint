@@ -1,0 +1,5 @@
+constraint-vacuity-lint 0.1.0 — CVL1
+set: 1 rights, 1 constraints, 1 fields
+D4 C-INVERTED: inverted permission — the right 'R-MAY-CONTEST' is exercised by 'contest'; the negated group offers no way out but exercising the right, so the exercise of the right is required — a right is a capability, so its absence may be forbidden but its exercise may not be required
+  also involves: R-MAY-CONTEST
+verdict: REFUSE-INFEASIBLE (1 finding(s), 0 note(s))

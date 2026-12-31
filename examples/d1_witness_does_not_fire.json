@@ -1,0 +1,17 @@
+{
+  "version": "CVL1",
+  "fields": [{"name": "spend", "kinds": ["int"]}],
+  "predicates": [],
+  "rights": [],
+  "constraints": [
+    {"id": "C-WITNESS-DOES-NOT-FIRE", "kind": "prohibition",
+     "guards": [{"declared": "spend"}],
+     "forbids": [{"out_of_range": {"field": "spend", "min": 0, "max": 100}}],
+     "requirements": [],
+     "predicate_forbids": [],
+     "group": null,
+     "failure_mode": "a proposal that declares spend above the cap",
+     "witness": {"fields": [{"field": "spend", "kind": "int", "value": 50}], "predicates": [], "rights": []},
+     "declared_unreachable": null}
+  ]
+}
